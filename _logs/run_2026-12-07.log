@@ -977,3 +977,8 @@
 2026-12-07 09:36:55,795 [INFO] [OK] USA/ECM_ENSEMBLE_Wheat_Spring_PRCP/cumulative dia 12 (2026-12-07 → 2026-12-19) 47588 bytes
 2026-12-07 09:36:55,819 [INFO] [OK] USA/ECM_ENSEMBLE_Wheat_Spring_PRCP/cumulative dia 14 (2026-12-07 → 2026-12-21) 48588 bytes
 2026-12-07 09:36:55,821 [INFO] Resumo: 974/974 sucessos, 0 erros
+2026-12-07 09:37:18,185 [INFO] [CLEANUP] Removidas 3756 pastas de histórico anteriores a 2026-11-07
+2026-12-07 09:37:18,728 [INFO] Manifest: C:\Users\server\OneDrive - CGB Enterprises, Inc\ZGC-PBI Research - Documents\Dataset Data Files\Weather_maps\manifest.json
+2026-12-07 09:37:18,731 [INFO] [GIT] Iniciando sincronização com GitHub...
+2026-12-07 09:39:31,791 [INFO] [GIT] Sucesso ✓
+2026-12-07 09:39:31,791 [INFO] ✓ Sincronizado com GitHub — Power BI atualiza no próximo refresh
