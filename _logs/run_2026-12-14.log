@@ -979,3 +979,5 @@
 2026-12-14 09:39:02,090 [INFO] [CLEANUP] Removidas 3980 pastas de histórico anteriores a 2026-11-14
 2026-12-14 09:39:03,199 [INFO] Manifest: C:\Users\server\OneDrive - CGB Enterprises, Inc\ZGC-PBI Research - Documents\Dataset Data Files\Weather_maps\manifest.json
 2026-12-14 09:39:03,202 [INFO] [GIT] Iniciando sincronização com GitHub...
+2026-12-14 09:42:07,687 [INFO] [GIT] Sucesso ✓
+2026-12-14 09:42:07,706 [INFO] ✓ Sincronizado com GitHub — Power BI atualiza no próximo refresh
