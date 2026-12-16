@@ -976,3 +976,8 @@
 2026-12-15 09:40:04,116 [INFO] [OK] USA/ECM_ENSEMBLE_Wheat_Spring_PRCP/cumulative dia 13 (2026-12-15 → 2026-12-28) 48760 bytes
 2026-12-15 09:40:04,116 [INFO] [OK] USA/ECM_ENSEMBLE_Wheat_Spring_PRCP/cumulative dia 14 (2026-12-15 → 2026-12-29) 49256 bytes
 2026-12-15 09:40:04,162 [INFO] Resumo: 974/974 sucessos, 0 erros
+2026-12-15 09:50:35,425 [INFO] [CLEANUP] Removidas 4012 pastas de histórico anteriores a 2026-11-15
+2026-12-15 09:51:11,363 [INFO] Manifest: C:\Users\server\OneDrive - CGB Enterprises, Inc\ZGC-PBI Research - Documents\Dataset Data Files\Weather_maps\manifest.json
+2026-12-15 09:51:11,586 [INFO] [GIT] Iniciando sincronização com GitHub...
+2026-12-15 10:08:02,446 [ERROR] [GIT] Erro: Command '['git', 'push', 'origin', 'main']' returned non-zero exit status 1.
+2026-12-15 10:08:02,787 [ERROR] ⚠ Falha no GitHub — verifique credenciais/repositório
